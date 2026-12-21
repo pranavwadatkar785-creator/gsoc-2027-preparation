@@ -1,0 +1,8 @@
+2026-12-21 22:27:14,130 - root - INFO - Entered Student management
+2026-12-21 22:27:16,189 - __main__ - INFO - Adding student
+2026-12-21 22:27:26,110 - student_utils.student_service - INFO - Valid age input
+2026-12-21 22:27:28,034 - student_utils.student_service - ERROR - Student JSON file is empty or corrupted
+2026-12-21 22:27:28,034 - student_utils.models - INFO - Converted to dictionary
+2026-12-21 22:27:28,035 - student_utils.student_service - INFO - Student saved to file
+2026-12-21 22:27:29,384 - __main__ - INFO - Displayed all students
+2026-12-21 22:27:30,439 - __main__ - INFO - Exited Student management
